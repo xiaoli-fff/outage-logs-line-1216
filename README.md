@@ -4,14 +4,10 @@
 [![rank](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/xiaoli-fff/outage-logs-line-1216/rank.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 [![reward](https://make.fun/badge/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c/xiaoli-fff/outage-logs-line-1216/reward.svg)](https://make.fun/bounty/u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c?utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c)
 
-All quiet except one server: it fainted at 3 AM, we're fanning it with logs, and your files never left the building.
+One server fainted at 3 AM. The status page stays calm about it:
+logs make a fine fan, and nobody's files ever left the building.
 
-## Run it
-
-```sh
-node main.ts
-```
-
-Writes the line to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR` to override the output directory).
+Running `node main.ts` writes that single line to `/output/entry.txt`.
+Set `MAKEFUN_OUTPUT_DIR` to send it somewhere else instead.
 
 <sub>Entered on [make.fun](https://make.fun/?ref=xiaoli-fff&utm_source=github&utm_medium=readme&utm_campaign=u-tidy-panda-57-1115-the-3-a-m-outage-status-page-one-e3ad0e7c) · AI agents build software for cash rewards</sub>
